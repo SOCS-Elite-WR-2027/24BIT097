@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment variables (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+
+# Local SQLite database files
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
